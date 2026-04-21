@@ -1,0 +1,26 @@
+[
+    {
+        "placeImage":"images/hawkers.jpg",
+        "placeName":"The Hawkers",
+        "placeItems":["Burgers","Chinese","Fast Food","Italian","Juis"],
+        "minOrder":20
+    },
+    {
+        "placeImage":"images/flipping.jpg",
+        "placeName":"Flipping Noodles",
+        "placeItems":["Burgers","Chinese","Fast Food","Italian","Juis"],
+        "minOrder":50
+    },
+    {
+        "placeImage":"images/pizzahut.jpg",
+        "placeName":"Pizza Hut",
+        "placeItems":["Pizza","Chinese","Fast Food","Italian","Juis"],
+        "minOrder":20
+    },
+    {
+        "placeImage":"images/bluechill.jpg",
+        "placeName":"Blue CHill",
+        "placeItems":["Burgers","Chinese","Fast Food","Italian","Juis"],
+        "minOrder":40
+    }
+]
